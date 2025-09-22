@@ -1,0 +1,15 @@
+.btn{
+    border: 1px solid teal;
+    color: teal;
+}
+
+.btn:active{
+    border: 1px solid teal;
+    color: teal;
+    background-color: rgb(230, 233, 233);
+}
+
+.btn:hover{
+    background-color: teal;
+    color: white;
+}

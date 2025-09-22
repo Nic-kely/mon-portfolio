@@ -1,0 +1,13 @@
+.icon{
+    margin-right: 10px;
+}
+
+.lien{
+    font-size: 20px;
+}
+
+@media (max-width: 786px) {
+    .lien{
+        display: none;
+    }
+}

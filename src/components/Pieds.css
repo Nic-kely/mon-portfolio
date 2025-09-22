@@ -1,0 +1,26 @@
+a{
+    text-decoration: none;
+}
+#piedpg{
+    background-color: rgba(18, 19, 19, 0.582);
+    position: relative;
+    bottom: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    z-index: 1;
+    font-weight: bold;
+}
+
+.mb-3 conctact{
+padding: 5px;
+}
+.form-control{
+    border: 1px solid rgb(235, 202, 20);
+    outline: none;
+    transition: box-shadow 0.3s, border-color 0,3s;
+}
+
+.form-control:focus{
+    border-color: rgb(235, 202, 20);
+    box-shadow: 0 0 10px rgb(221, 196, 58);
+}

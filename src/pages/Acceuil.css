@@ -1,0 +1,24 @@
+.btn1{
+    border: 1px solid teal;
+    background-color: white;
+    color: teal;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.btn1:hover{
+    color: white;
+    background-color: teal;
+}
+
+.btn1:active{
+    box-shadow: 0 0 10px teal;
+}
+
+
+.contenu{
+    border: 1px solid teal;
+    padding: 30px;
+    border-radius: 10px;
+    height: 80vh;
+}
